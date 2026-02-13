@@ -1,0 +1,1 @@
+package com.demo; public class App { public static int add(int a,int b){ throw new RuntimeException(); }}
